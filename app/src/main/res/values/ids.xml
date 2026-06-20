@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <item name="image_color" type="id" />
+    <item name="alpha" type="id" />
+
+</resources>

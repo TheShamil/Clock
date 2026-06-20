@@ -1,0 +1,13 @@
+package com.example.clock.helpers.notification_helpers;
+
+public class NotificationIdHelper {
+    public static final int ALARM_TRIGGERING_NOTIFICATION_ID = 99,
+            NEXT_ALARM_INFO_NOTIFICATION_ID = 100,
+            STARTED_ALARMS_INFO_NOTIFICATION_ID = 101,
+            STOPWATCH_INFO_NOTIFICATION_ID = 102,
+            STOPWATCH_SERVICE_STUB_NOTIFICATION_ID = 103,
+            TIMER_SERVICE_STUB_NOTIFICATION_ID = 104,
+            TRIGGERING_SERVICE_STUB_NOTIFICATION_ID = 105,
+            TIMER_INFO_NOTIFICATION_ID = 106,
+            TIMER_TRIGGERING_NOTIFICATION_ID = 107;
+}

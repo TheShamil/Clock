@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Часы</string>
+
+    <string name="info_notification_group_description">Информационные уведомления</string>
+    <string name="triggering_notification_group_description">Сигнальные уведомления</string>
+
+    <string name="alarm_triggering_notification_channel_description">Сигналы будильников</string>
+    <string name="delayed_alarm_info_notification_channel_description">Отложенные будильники</string>
+    <string name="next_alarm_info_notification_channel_description">Следующие будильники</string>
+    <string name="started_alarms_info_channel_description">Запущенные будильники</string>
+    <string name="stopwatch_info_notification_channel_description">Состояние секундомера</string>
+    <string name="stub_notification_channel_description">Уведомления-заглушки</string>
+    <string name="timer_info_notification_channel_description">Состояние таймера</string>
+    <string name="timer_triggering_notification_channel_description">Сигналы таймеров</string>
+
+    <string name="history">История</string>
+    <string name="absence_of_history">История чиста</string>
+
+    <string name="colon">:</string>
+    <string name="full_stop">.</string>
+
+    <string name="permissions">РАЗРЕШЕНИЯ</string>
+    <string name="main_settings">ОСНОВНЫЕ НАСТРОЙКИ</string>
+    <string name="main_alarm_settings">ОСНОВНЫЕ НАСТРОЙКИ БУДИЛЬНИКОВ</string>
+    <string name="default_alarm_settings">СТАНДАРТНЫЕ НАСТРОЙКИ БУДИЛЬНИКОВ</string>
+    <string name="main_timer_settings">ОСНОВНЫЕ НАСТРОЙКИ ТАЙМЕРА</string>
+
+    <string name="is_saving_alarms_in_trash_description">Сохранять удалённые будильники в корзине.</string>
+    <string name="is_saving_history_description">Сохранять историю с информацией о сработавших будильниках и таймерах.</string>
+    <string name="volume">Громкость</string>
+    <string name="volume_description">Установите громкость будильников и таймеров.</string>
+    <string name="triggering_auto_stop_time">Автоотключение сигнала</string>
+    <string name="alarm_triggering_auto_stop_time_description">Установите время, после которого будильник будет заглушен.</string>
+    <string name="timer_triggering_auto_stop_time_description">Установите время, после которого таймер будет заглушен.</string>
+    <string name="next_alarm_info_notification">Уведомление перед следующим будильником</string>
+    <string name="next_alarm_info_notification_description">Установите время отправки уведомления перед срабатыванием следующего будильника.</string>
+    <string name="next_alarm_info_notification_dialog_title">Время отправки уведомления перед следующим будильником</string>
+    <string name="is_started_alarms_notification">Уведомление с управлением запущенными будильниками</string>
+    <string name="volume_increase_duration">Нарастание громкости</string>
+    <string name="alarm_volume_increase_duration_description">Установите длительность нарастания громкости будильника.</string>
+    <string name="timer_volume_increase_duration_description">Установите длительность нарастания громкости таймера.</string>
+    <string name="interval_between_triggering_repeats">Интервал между повторами сигнала</string>
+    <string name="number_of_triggering_repeats">Количество повторов сигнала</string>
+
+    <string name="alarm_trash">Корзина будильников</string>
+    <string name="trash">Корзина</string>
+    <string name="select_object_to_restore">Выберите объект, который хотите восстановить!</string>
+    <string name="absence_of_alarms_in_trash">Нет удалённых будильников</string>
+
+    <string name="settings">Настройки</string>
+    <string name="new_alarm">Новый будильник</string>
+    <string name="setting_alarm">Изменение будильника</string>
+
+    <string name="triggering_time">Время срабатывания</string>
+
+    <string name="ringtone">Мелодия</string>
+    <string name="weather_ringtone">Погода</string>
+    <string name="nature_ringtone">Природа</string>
+    <string name="sea_ringtone">Море</string>
+    <string name="dreams_ringtone">Грёзы</string>
+    <string name="timer_ringtone">Таймер</string>
+    <string name="custom_ringtone">Пользовательская</string>
+
+    <string name="repeat">Повтор</string>
+    <string name="once">Однократно</string>
+    <string name="daily">Ежедневно</string>
+    <string name="weekdays">По будням</string>
+    <string name="select_days">Выбрать дни</string>
+    <string name="monday">понедельник</string>
+    <string name="tuesday">вторник</string>
+    <string name="wednesday">среда</string>
+    <string name="thursday">четверг</string>
+    <string name="friday">пятница</string>
+    <string name="saturday">суббота</string>
+    <string name="sunday">воскресенье</string>
+    <string name="monday_shortcut">пн</string>
+    <string name="tuesday_shortcut">вт</string>
+    <string name="wednesday_shortcut">ср</string>
+    <string name="thursday_shortcut">чт</string>
+    <string name="friday_shortcut">пт</string>
+    <string name="saturday_shortcut">сб</string>
+    <string name="sunday_shortcut">вс</string>
+
+    <string name="description">Описание</string>
+    <string name="add_alarm_label">Добавить этикетку будильника</string>
+    <string name="change_alarm_label">Изменить этикетку будильника</string>
+    <string name="label_text">Текст этикетки</string>
+
+    <string name="is_vibration">Вибрировать при сигнале</string>
+    <string name="is_removing_after_triggering">Удалить после срабатывания</string>
+
+    <string name="OK">ОК</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="autostart">Автозапуск</string>
+    <string name="autostart_description">Включите автозапуск приложения, если вы этого ещё не сделали, для того, чтобы обеспечить возобновление:\n\n– секундомера, таймера
+        и будильников после перезагрузки устройства;\n\n– будильников после изменения системного времени и даты.\n\nДля этого перейдите к настройкам, найдите данное
+        приложение и включите у него автозапуск.\n\nУчтите, что если затем вы всё же решите отключить эту функцию, то секундомер, таймер и будильники приостановятся, и вам
+        придётся возобновлять их снова.</string>
+
+    <string name="display_on_lock_screen_permission">Отображение на экране блокировки</string>
+    <string name="display_on_lock_screen_permission_granted_description">Вам не требуется включать отображение приложения на экране блокировки, так как это уже
+        сделано.\n\n</string>
+    <string name="display_on_lock_screen_permission_description">Включите отображение приложения на экране блокировки для того, чтобы на нём могло появиться окно со звенящим
+        будильником.\n\nДля этого перейдите к настройкам и предоставьте приложению разрешение отображения на экране блокировки.</string>
+
+    <string name="battery_optimization">Оптимизация батареи</string>
+    <string name="battery_optimization_disabled_description">Вам не требуется выключать оптимизацию батареи у приложения, так как это уже сделано.\n\n</string>
+    <string name="battery_optimization_description">Отключите оптимизацию батареи у приложения, сняв все ограничения контроля фоновой активности, для того, чтобы обеспечить
+        мгновенный сигнал окончания таймера, даже когда приложение не запущено.\n\nДля этого перейдите к настройкам, найдите данное приложение и отключите у него все
+        ограничения фоновой активности.\n\nУчтите, что если вы решите сделать приложение неактивным, то секундомер, таймер и будильники приостановятся, и вам придётся
+        возобновлять их снова.</string>
+
+    <string name="permit">Разрешить</string>
+    <string name="go_to_settings">Перейти к настройкам</string>
+
+    <string name="absence_of_alarms">Нет будильников</string>
+
+    <string name="wrong_file">Выбран неправильный файл!</string>
+    <string name="alarm_incorrect_time">У вас уже есть будильник с таким временем!</string>
+    <string name="settings_alarm_has_been_removed">Изменяемый будильник был удален!</string>
+    <string name="alarm_limit_was_reached">Достигнуто максимальное количество будильников!</string>
+    <string name="select_object_to_remove">Выберите объект, который хотите удалить!</string>
+
+    <string name="alarm">Будильник</string>
+    <string name="delayed_alarm">Отложенный будильник</string>
+
+    <string name="delay_button">Отложить</string>
+    <string name="delayed_alarm_info_notification_title">Будильник отложен</string>
+
+    <string name="next_alarm_info_notification_title">Следующий будильник</string>
+    <string name="turn_off">Отключить</string>
+    <string name="remove_button">Удалить</string>
+
+    <string name="started_alarms_info_notification_title">Установленные будильники</string>
+    <string name="started_alarms_info_notification_description">Потяните вниз, чтобы посмотреть</string>
+
+    <string name="continue_button">Продолжить</string>
+    <string name="pause_button">Пауза</string>
+    <string name="stop_button">Стоп</string>
+
+    <string name="stopwatch_default_time">00:00:00.00</string>
+    <string name="stopwatch_is_started">Секундомер запущен</string>
+    <string name="stopwatch_is_paused">Секундомер остановлен</string>
+    <string name="flag_button">Флаг</string>
+
+    <string name="timer">Таймер</string>
+    <string name="timer_is_started">Таймер запущен</string>
+    <string name="timer_is_paused">Таймер остановлен</string>
+
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="day_shortcut">д</string>
+    <string name="hour_shortcut">ч</string>
+    <string name="minute_shortcut">мин</string>
+    <string name="second_shortcut">сек</string>
+    <string name="now">Сейчас</string>
+    <string name="in">Через</string>
+    <string name="never">Никогда</string>
+
+    <string name="triggering_is_missed">Пропущен</string>
+    <string name="triggering_is_accepted">Принят</string>
+    <string name="turned_on_feminine">Включена</string>
+    <string name="turned_off_feminine">Выключена</string>
+    <string name="turned_on_neuter">Включено</string>
+    <string name="turned_off_neuter">Выключено</string>
+
+    <string name="count_of_selected_items">Выбрано: %1$d</string>
+    <string name="elapsed_time_from_previous_flag">+ %1$s</string>
+    <string name="total_time">Всего %1$s</string>
+    <string name="triggering_time_object_info">Тип: %1$s</string>
+    <string name="is_triggering_missed_info">Сигнал: %1$s</string>
+    <string name="time_info">Установленное время: %1$s</string>
+    <string name="triggering_duration_info">Продолжительность сигнала: %1$s</string>
+    <string name="repeat_info">Повтор: %1$s</string>
+    <string name="ringtone_info">Мелодия: %1$s</string>
+    <string name="is_vibration_info">Вибрация: %1$s</string>
+    <string name="is_removing_after_triggering_info">Удаление после срабатывания: %1$s</string>
+    <string name="description_info">Описание: %1$s</string>
+    <string name="delay_time_info">Был отложен на %1$s</string>
+
+</resources>

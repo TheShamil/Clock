@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/MatchParentContentView">
+
+    <com.example.clock.views.progress_bars.CircularProgressBar
+        android:id="@+id/remaining_time_progress_bar"
+        style="@style/SquareIndeterminateContentView"
+        android:layout_marginBottom="85dp"
+        app:stroke_thickness="14dp"
+        app:background_color="@color/very_light_gray"
+        app:max="120"
+        app:layout_constraintWidth_percent="0.8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/remaining_time_text"
+        style="@style/WrapContentView"
+        android:textSize="@dimen/time_object_title_text_view_text_size"
+        app:layout_constraintBottom_toBottomOf="@+id/remaining_time_progress_bar"
+        app:layout_constraintStart_toStartOf="@+id/remaining_time_progress_bar"
+        app:layout_constraintEnd_toEndOf="@+id/remaining_time_progress_bar"
+        app:layout_constraintTop_toTopOf="@+id/remaining_time_progress_bar" />
+
+    <TextView
+        android:id="@+id/total_time_text"
+        style="@style/WrapContentView"
+        android:textSize="@dimen/time_object_subtitle_text_view_text_size"
+        app:layout_constraintStart_toStartOf="@+id/remaining_time_progress_bar"
+        app:layout_constraintEnd_toEndOf="@+id/remaining_time_progress_bar"
+        app:layout_constraintTop_toBottomOf="@+id/remaining_time_text"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

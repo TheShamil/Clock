@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <item name="tab_background_alpha" format="float" type="integer">0.3</item>
+
+</resources>

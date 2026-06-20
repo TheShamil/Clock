@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/PopupInfoLayout">
+
+    <androidx.cardview.widget.CardView
+        style="@style/MyCardView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:foreground="@drawable/unselected_dark_dim_selector">
+
+        <LinearLayout
+            style="@style/InfoLayout"
+            android:orientation="vertical">
+
+            <include layout="@layout/alarm_layout" />
+
+            <include layout="@layout/alarm_popup_layout" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</FrameLayout>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/MatchParentContentView">
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/back_button"
+        style="@style/ActionBarImageView"
+        android:contentDescription="@null"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/cross_selector" />
+
+    <TextView
+        android:id="@+id/title_text"
+        style="@style/ActionBarTextView"
+        android:gravity="center_horizontal|bottom"
+        app:layout_constraintBottom_toTopOf="@+id/remaining_time_text"
+        app:layout_constraintStart_toEndOf="@+id/back_button"
+        app:layout_constraintEnd_toStartOf="@+id/complete_button"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/complete_button"
+        style="@style/ActionBarImageView"
+        android:contentDescription="@null"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/check_selector" />
+
+    <TextView
+        android:id="@+id/remaining_time_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal|top"
+        android:textColor="@color/very_dark_gray"
+        android:textSize="15sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/title_text" />
+
+    <com.example.clock.views.scrolling_views.FadingPaddingScrollView
+        android:id="@+id/settings_scroll_view"
+        style="@style/FadingPaddingScrollView"
+        android:layout_marginTop="25dp"
+        android:paddingTop="25dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/remaining_time_text">
+
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/MatchParentContentView">
+
+            <include
+                android:id="@+id/alarm_time_picker"
+                layout="@layout/alarm_time_picker"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <include
+                android:id="@+id/alarm_day_picker"
+                layout="@layout/alarm_day_picker"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/alarm_time_picker" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/alarm_settings_recycler_view"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:overScrollMode="never"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/alarm_day_picker" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.example.clock.views.scrolling_views.FadingPaddingScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <ripple android:color="@color/selected_dim_selector_pressed_color" />
+    </item>
+    <item android:drawable="@color/selected_dark_dim_selector_unpressed_color"/>
+</layer-list>

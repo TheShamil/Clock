@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="HorizontalGuideLine" parent="WrapContentView">
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="VerticalGuideLine" parent="WrapContentView">
+        <item name="android:orientation">vertical</item>
+    </style>
+
+</resources>

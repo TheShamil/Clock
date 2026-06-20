@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#000000</color>
+    <color name="super_dark_gray">#313131</color>
+    <color name="very_dark_gray">#666666</color>
+    <color name="dark_gray">#969696</color>
+    <color name="gray">#BABABA</color>
+    <color name="light_gray">#C4C4C4</color>
+    <color name="very_light_gray">#E6E6E6</color>
+    <color name="super_light_gray">#F0F0F0</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="light_blue">#0C84FF</color>
+    <color name="blue">#0C84FF</color>
+
+    <color name="dark_purple">#8C93AF</color>
+
+    <color name="green">#34A500</color>
+    <color name="red">#E80F00</color>
+
+    <color name="activity_background">#F7F7F7</color>
+
+    <color name="unselected_dark_dim_selector_pressed_color">#20000000</color>
+    <color name="unselected_light_dim_selector_pressed_color">#20000000</color>
+
+    <color name="selected_dim_selector_pressed_color">#10000000</color>
+    <color name="selected_dark_dim_selector_unpressed_color">#10000000</color>
+    <color name="selected_light_dim_selector_unpressed_color">#10000000</color>
+
+    <color name="unselected_circle_light_background">#EDEDED</color>
+    <color name="unselected_circle_dark_background">#E5E5E5</color>
+
+    <color name="divider_background">#D8D8D8</color>
+
+    <color name="seek_bar_background">@color/super_light_gray</color>
+
+    <color name="switch_light_track_unchecked_color">@color/very_light_gray</color>
+    <color name="switch_dark_track_unchecked_color">#D8D8D8</color>
+
+    <color name="absence_of_items_background">@color/blue</color>
+    <color name="absence_of_items_foreground">@color/white</color>
+
+    <color name="paused_time_object_title_text_color">@color/very_dark_gray</color>
+    <color name="paused_time_object_subtitle_text_color">@color/dark_gray</color>
+
+    <color name="button_background_color">@color/super_light_gray</color>
+    <color name="button_text_color">#606060</color>
+
+</resources>

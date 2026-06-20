@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="15dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="15dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/repeat_title_text"
+        style="@style/SettingsTitleTextView"
+        android:layout_width="wrap_content"
+        android:text="@string/repeat"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/repeat_text"
+        style="@style/SettingsChoiceTextView"
+        app:layout_constraintBottom_toBottomOf="@+id/repeat_title_text"
+        app:layout_constraintStart_toEndOf="@+id/repeat_title_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/monday_picking_card"
+        style="@style/AlarmDayPickingCardView"
+        android:layout_marginEnd="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/tuesday_picking_card"
+        app:layout_constraintTop_toBottomOf="@+id/repeat_title_text">
+
+        <TextView
+            android:id="@+id/monday_picking_text"
+            style="@style/AlarmDayPickingTextView"
+            android:text="@string/monday_shortcut" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/tuesday_picking_card"
+        style="@style/AlarmDayPickingCardView"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/monday_picking_card"
+        app:layout_constraintEnd_toStartOf="@+id/wednesday_picking_card"
+        app:layout_constraintTop_toBottomOf="@+id/repeat_title_text">
+
+        <TextView
+            android:id="@+id/tuesday_picking_text"
+            style="@style/AlarmDayPickingTextView"
+            android:text="@string/tuesday_shortcut" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/wednesday_picking_card"
+        style="@style/AlarmDayPickingCardView"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tuesday_picking_card"
+        app:layout_constraintEnd_toStartOf="@+id/thursday_picking_card"
+        app:layout_constraintTop_toBottomOf="@+id/repeat_title_text">
+
+        <TextView
+            android:id="@+id/wednesday_picking_text"
+            style="@style/AlarmDayPickingTextView"
+            android:text="@string/wednesday_shortcut" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/thursday_picking_card"
+        style="@style/AlarmDayPickingCardView"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/wednesday_picking_card"
+        app:layout_constraintEnd_toStartOf="@+id/friday_picking_card"
+        app:layout_constraintTop_toBottomOf="@+id/repeat_title_text">
+
+        <TextView
+            android:id="@+id/thursday_picking_text"
+            style="@style/AlarmDayPickingTextView"
+            android:text="@string/thursday_shortcut" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/friday_picking_card"
+        style="@style/AlarmDayPickingCardView"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/thursday_picking_card"
+        app:layout_constraintEnd_toStartOf="@+id/saturday_picking_card"
+        app:layout_constraintTop_toBottomOf="@+id/repeat_title_text">
+
+        <TextView
+            android:id="@+id/friday_picking_text"
+            style="@style/AlarmDayPickingTextView"
+            android:text="@string/friday_shortcut" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/saturday_picking_card"
+        style="@style/AlarmDayPickingCardView"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/friday_picking_card"
+        app:layout_constraintEnd_toStartOf="@+id/sunday_picking_card"
+        app:layout_constraintTop_toBottomOf="@+id/repeat_title_text">
+
+        <TextView
+            android:id="@+id/saturday_picking_text"
+            style="@style/AlarmDayPickingTextView"
+            android:text="@string/saturday_shortcut" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/sunday_picking_card"
+        style="@style/AlarmDayPickingCardView"
+        android:layout_marginStart="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/saturday_picking_card"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/repeat_title_text">
+
+        <TextView
+            android:id="@+id/sunday_picking_text"
+            style="@style/AlarmDayPickingTextView"
+            android:text="@string/sunday_shortcut" />
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

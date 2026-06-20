@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/triggering_time_text"
+        style="@style/AlarmTimeTextView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/alarm_time_of_day_text"
+        style="@style/AlarmTimeOfDayTextView"
+        app:layout_constraintBaseline_toBaselineOf="@+id/triggering_time_text"
+        app:layout_constraintEnd_toStartOf="@+id/description_text"
+        app:layout_constraintStart_toEndOf="@+id/triggering_time_text" />
+
+    <TextView
+        android:id="@+id/description_text"
+        style="@style/AlarmShortcutInfoTextView"
+        android:layout_marginEnd="7dp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/triggering_time_text"
+        app:layout_constraintEnd_toStartOf="@+id/select_button"
+        app:layout_constraintStart_toEndOf="@+id/alarm_time_of_day_text" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/delayed_alarm_icon"
+        style="@style/DelayedAlarmImageView"
+        app:layout_constraintBottom_toBottomOf="@+id/repeat_text"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/triggering_time_text" />
+
+    <View
+        android:id="@+id/delayed_alarm_margin"
+        style="@style/DelayedAlarmMargin"
+        app:layout_constraintBottom_toBottomOf="@+id/repeat_text"
+        app:layout_constraintTop_toBottomOf="@+id/triggering_time_text"
+        app:layout_constraintStart_toEndOf="@+id/delayed_alarm_icon"/>
+
+    <TextView
+        android:id="@+id/repeat_text"
+        style="@style/AlarmInfoTextView"
+        app:layout_constraintStart_toEndOf="@+id/delayed_alarm_margin"
+        app:layout_constraintTop_toBottomOf="@+id/triggering_time_text" />
+
+    <TextView
+        android:id="@+id/remaining_time_text"
+        style="@style/AlarmShortcutInfoTextView"
+        android:layout_marginEnd="7dp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/repeat_text"
+        app:layout_constraintEnd_toStartOf="@+id/select_button"
+        app:layout_constraintStart_toEndOf="@+id/repeat_text" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/select_button"
+        style="@style/ImageView"
+        android:contentDescription="@null"
+        android:padding="15dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

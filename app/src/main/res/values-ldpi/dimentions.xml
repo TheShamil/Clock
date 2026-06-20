@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="tab_container_margin">2dp</dimen>
+    <dimen name="tab_image_view_padding">8dp</dimen>
+
+    <dimen name="alarm_layout_text_view_big_text_size">28sp</dimen>
+    <dimen name="alarm_layout_text_view_small_text_size">13sp</dimen>
+
+    <dimen name="alarm_day_picking_text_view_text_size">15sp</dimen>
+
+    <dimen name="history_object_item_image_view_padding">5.5dp</dimen>
+    <dimen name="history_object_popup_image_view_padding">3.5dp</dimen>
+    <dimen name="history_object_text_view_text_size">18sp</dimen>
+
+    <dimen name="flag_image_view_padding">12dp</dimen>
+    <dimen name="flag_text_view_text_size">15sp</dimen>
+
+    <dimen name="number_picker_big_text_size">32sp</dimen>
+
+    <dimen name="time_object_title_text_view_text_size">37sp</dimen>
+    <dimen name="time_object_subtitle_text_view_text_size">16sp</dimen>
+
+    <dimen name="stopwatch_elapsed_text_view_vertical_padding">20dp</dimen>
+
+</resources>

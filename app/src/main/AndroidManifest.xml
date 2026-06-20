@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.clock"
+    android:installLocation="internalOnly"
+    tools:ignore="LockedOrientationActivity">
+
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.QUICKBOOT_POWERON" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD" />
+
+    <application
+        android:name="com.example.clock.MyApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/app_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/app_icon_round"
+        android:supportsRtl="true"
+        android:theme="@style/ApplicationTheme"
+        tools:targetApi="s">
+        <activity
+            android:name="com.example.clock.activities.other_activities.other_activities.MainActivity"
+            android:alwaysRetainTaskState="true"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.example.clock.activities.other_activities.other_activities.AlarmSettingsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.example.clock.activities.other_activities.other_activities.TriggeringActivity"
+            android:autoRemoveFromRecents="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:showOnLockScreen="true"
+            android:taskAffinity="@string/alarm_triggering_activity_task_affinity" />
+        <activity
+            android:name="com.example.clock.activities.items_activities.alarm.AlarmRemovingActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.example.clock.activities.items_activities.alarm_trash.AlarmTrashActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.example.clock.activities.items_activities.alarm_trash.AlarmTrashRemovingActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.example.clock.activities.other_activities.other_activities.SettingsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.example.clock.activities.items_activities.history.HistoryActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.example.clock.activities.items_activities.history.HistoryRemovingActivity"
+            android:screenOrientation="portrait" />
+
+        <receiver
+            android:name="com.example.clock.receivers.system_change.BootCompletedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.example.clock.receivers.system_change.TimeChangedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.example.clock.receivers.alarm.AlarmTriggeringNotificationCreationReceiver" />
+        <receiver android:name="com.example.clock.receivers.alarm.DelayedAlarmInfoNotificationActionReceiver" />
+        <receiver android:name="com.example.clock.receivers.alarm.NextAlarmInfoNotificationActionReceiver" />
+        <receiver android:name="com.example.clock.receivers.alarm.NextAlarmInfoNotificationCreationReceiver" />
+        <receiver android:name="com.example.clock.receivers.alarm.StartedAlarmsNotificationActionReceiver" />
+        <receiver android:name="com.example.clock.receivers.stopwatch.StopwatchInfoNotificationActionReceiver" />
+        <receiver android:name="com.example.clock.receivers.timer.TimerInfoNotificationActionReceiver" />
+        <receiver android:name="com.example.clock.receivers.triggering_service.TriggeringServiceActionReceiver" />
+
+        <!-- android:stopWithTask="false" -->
+        <service android:name="com.example.clock.services.services.StopwatchService" />
+        <service android:name="com.example.clock.services.services.TimerService" />
+        <service android:name="com.example.clock.services.services.TriggeringService" />
+    </application>
+
+</manifest>

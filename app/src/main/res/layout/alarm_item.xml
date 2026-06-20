@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/AlarmItemCardView"
+    android:foreground="@drawable/unselected_dark_dim_selector">
+
+    <FrameLayout style="@style/InfoLayout">
+
+        <include layout="@layout/alarm_layout" />
+
+    </FrameLayout>
+
+</androidx.cardview.widget.CardView>

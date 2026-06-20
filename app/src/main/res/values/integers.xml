@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <integer name="bounce_duration">1500</integer>
+    <integer name="image_selector_duration">200</integer>
+    <integer name="background_selector_duration">300</integer>
+    <integer name="pressed_image_alpha">120</integer>
+
+</resources>

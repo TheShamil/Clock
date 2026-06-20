@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">ا</string>
+
+    <string name="info_notification_group_description">ا</string>
+    <string name="triggering_notification_group_description">ا</string>
+
+    <string name="alarm_triggering_notification_channel_description">ا</string>
+    <string name="delayed_alarm_info_notification_channel_description">ا</string>
+    <string name="next_alarm_info_notification_channel_description">ا</string>
+    <string name="started_alarms_info_channel_description">ا</string>
+    <string name="stopwatch_info_notification_channel_description">ا</string>
+    <string name="stub_notification_channel_description">ا</string>
+    <string name="timer_info_notification_channel_description">ا</string>
+    <string name="timer_triggering_notification_channel_description">ا</string>
+
+    <string name="history">ا</string>
+    <string name="absence_of_history">ا</string>
+
+    <string name="colon">ا</string>
+    <string name="full_stop">ا</string>
+
+    <string name="permissions">ا</string>
+    <string name="main_settings">ا</string>
+    <string name="main_alarm_settings">ا</string>
+    <string name="default_alarm_settings">ا</string>
+    <string name="main_timer_settings">ا</string>
+
+    <string name="is_saving_alarms_in_trash_description">ا</string>
+    <string name="is_saving_history_description">ا</string>
+    <string name="volume">ا</string>
+    <string name="volume_description">ا</string>
+    <string name="triggering_auto_stop_time">ا</string>
+    <string name="alarm_triggering_auto_stop_time_description">ا</string>
+    <string name="timer_triggering_auto_stop_time_description">ا</string>
+    <string name="next_alarm_info_notification">ا</string>
+    <string name="next_alarm_info_notification_description">ا</string>
+    <string name="next_alarm_info_notification_dialog_title">ا</string>
+    <string name="is_started_alarms_notification">ا</string>
+    <string name="volume_increase_duration">ا</string>
+    <string name="alarm_volume_increase_duration_description">ا</string>
+    <string name="timer_volume_increase_duration_description">ا</string>
+    <string name="interval_between_triggering_repeats">ا</string>
+    <string name="number_of_triggering_repeats">ا</string>
+
+    <string name="alarm_trash">ا</string>
+    <string name="trash">ا</string>
+    <string name="select_object_to_restore">ا</string>
+    <string name="absence_of_alarms_in_trash">ا</string>
+
+    <string name="settings">ا</string>
+    <string name="new_alarm">ا</string>
+    <string name="setting_alarm">ا</string>
+
+    <string name="triggering_time">ا</string>
+
+    <string name="ringtone">ا</string>
+    <string name="weather_ringtone">ا</string>
+    <string name="nature_ringtone">ا</string>
+    <string name="sea_ringtone">ا</string>
+    <string name="dreams_ringtone">ا</string>
+    <string name="timer_ringtone">ا</string>
+    <string name="custom_ringtone">ا</string>
+
+    <string name="repeat">ا</string>
+    <string name="once">ا</string>
+    <string name="daily">ا</string>
+    <string name="weekdays">ا</string>
+    <string name="select_days">ا</string>
+    <string name="monday">ا</string>
+    <string name="tuesday">ا</string>
+    <string name="wednesday">ا</string>
+    <string name="thursday">ا</string>
+    <string name="friday">ا</string>
+    <string name="saturday">ا</string>
+    <string name="sunday">ا</string>
+    <string name="monday_shortcut">اا</string>
+    <string name="tuesday_shortcut">ا</string>
+    <string name="wednesday_shortcut">ا</string>
+    <string name="thursday_shortcut">ا</string>
+    <string name="friday_shortcut">ا</string>
+    <string name="saturday_shortcut">ا</string>
+    <string name="sunday_shortcut">ا</string>
+
+    <string name="description">ا</string>
+    <string name="add_alarm_label">ا</string>
+    <string name="change_alarm_label">ا</string>
+    <string name="label_text">ا</string>
+
+    <string name="is_vibration">ا</string>
+    <string name="is_removing_after_triggering">ا</string>
+
+    <string name="OK">ا</string>
+    <string name="cancel">ا</string>
+
+    <string name="autostart">ا</string>
+    <string name="autostart_description">ا</string>
+
+    <string name="display_on_lock_screen_permission">ا</string>
+    <string name="display_on_lock_screen_permission_granted_description">ا</string>
+    <string name="display_on_lock_screen_permission_description">ا</string>
+
+    <string name="battery_optimization">ا</string>
+    <string name="battery_optimization_disabled_description">ا</string>
+    <string name="battery_optimization_description">ا</string>
+
+    <string name="permit">ا</string>
+    <string name="go_to_settings">ا</string>
+
+    <string name="absence_of_alarms">ا</string>
+
+    <string name="wrong_file">ا</string>
+    <string name="alarm_incorrect_time">ا</string>
+    <string name="settings_alarm_has_been_removed">ا</string>
+    <string name="alarm_limit_was_reached">ا</string>
+    <string name="select_object_to_remove">ا</string>
+
+    <string name="alarm">ا</string>
+    <string name="delayed_alarm">ا</string>
+
+    <string name="delay_button">ا</string>
+    <string name="delayed_alarm_info_notification_title">ا</string>
+
+    <string name="next_alarm_info_notification_title">ا</string>
+    <string name="turn_off">ا</string>
+    <string name="remove_button">ا</string>
+
+    <string name="started_alarms_info_notification_title">ا</string>
+    <string name="started_alarms_info_notification_description">ا</string>
+
+    <string name="continue_button">ا</string>
+    <string name="pause_button">ا</string>
+    <string name="stop_button">ا</string>
+
+    <string name="stopwatch_default_time">ا</string>
+    <string name="stopwatch_is_started">ا</string>
+    <string name="stopwatch_is_paused">ا</string>
+    <string name="flag_button">ا</string>
+
+    <string name="timer">ا</string>
+    <string name="timer_is_started">ا</string>
+    <string name="timer_is_paused">ا</string>
+
+    <string name="am">ا</string>
+    <string name="pm">ا</string>
+    <string name="day_shortcut">ا</string>
+    <string name="hour_shortcut">ا</string>
+    <string name="minute_shortcut">ا</string>
+    <string name="second_shortcut">ا</string>
+    <string name="now">ا</string>
+    <string name="in">ا</string>
+    <string name="never">ا</string>
+
+    <string name="triggering_is_missed">ا</string>
+    <string name="triggering_is_accepted">ا</string>
+    <string name="turned_on_feminine">ا</string>
+    <string name="turned_off_feminine">ا</string>
+    <string name="turned_on_neuter">ا</string>
+    <string name="turned_off_neuter">ا</string>
+
+    <string name="count_of_selected_items">ا %1$d</string>
+    <string name="elapsed_time_from_previous_flag">ا %1$s</string>
+    <string name="total_time">ا %1$s</string>
+    <string name="triggering_time_object_info">ا %1$s</string>
+    <string name="is_triggering_missed_info">ا %1$s</string>
+    <string name="time_info">ا %1$s</string>
+    <string name="triggering_duration_info">ا %1$s</string>
+    <string name="repeat_info">ا %1$s</string>
+    <string name="ringtone_info">ا %1$s</string>
+    <string name="is_vibration_info">ا %1$s</string>
+    <string name="is_removing_after_triggering_info">ا %1$s</string>
+    <string name="description_info">ا %1$s</string>
+    <string name="delay_time_info">ا %1$s</string>
+
+</resources>
