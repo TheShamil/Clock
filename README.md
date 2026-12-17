@@ -2,13 +2,9 @@
 
 Android-приложение «Часы» на **Java**: будильники, секундомер и таймер в одном приложении. Проект выполнен полностью самостоятельно: от архитектуры и интерфейса до фоновых сервисов и уведомлений. Без сторонних библиотек: только AndroidX и Material Components.
 
-<!--
-Добавь скриншоты в папку docs/screenshots и раскомментируй:
-
-| Будильники | Настройка будильника | Секундомер | Таймер |
-|------------|----------------------|------------|--------|
-| <img src="docs/screenshots/alarms.png" width="200"> | <img src="docs/screenshots/alarm_settings.png" width="200"> | <img src="docs/screenshots/stopwatch.png" width="200"> | <img src="docs/screenshots/timer.png" width="200"> |
--->
+| Будильники | Настройка будильника | Таймер | Настройки |
+|------------|----------------------|------------|--------|-----------|
+| <img src="docs/screenshots/alarms.jpg" width="200"> | <img src="docs/screenshots/alarm_settings.jpg" width="200"> | <img src="docs/screenshots/timer.jpg" width="200"> | <img src="docs/screenshots/settings.jpg" width="200"> |
 
 ## Возможности
 
